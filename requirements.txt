@@ -1,0 +1,10 @@
+streamlit
+diffusers==0.25.0
+torch
+transformers
+accelerate
+deep_translator
+safetensors
+huggingface_hub<0.25.0
+numpy<2.0.0
+translate
